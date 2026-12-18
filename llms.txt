@@ -44,3 +44,4 @@
 - [P020C](https://docs.autopilot.jetrails.com/patches/p020c.md): Unattended Upgrade Enhancements
 - [P021C](https://docs.autopilot.jetrails.com/patches/p021c.md): Deploy Pipeline Update
 - [P022C](https://docs.autopilot.jetrails.com/patches/p022c.md): PHP Critical Update
+- [P023C](https://docs.autopilot.jetrails.com/patches/p023c.md): PHP Critical Update
